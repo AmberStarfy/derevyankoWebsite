@@ -16,6 +16,21 @@ h1,h2,h3 {
     background: #26241d
   }
 
+  .topBarDiv {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: 1px;
+    border: 1px solid white;
+    text-align: left;
+  }
+  .topBarDiv img {
+    border: none;
+    display: inline-block;
+    vertical-align: central;
+  }
+
   a:link {
     color: #58a6ff
   }
