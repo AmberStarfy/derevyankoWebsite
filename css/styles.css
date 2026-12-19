@@ -16,6 +16,33 @@ h1,h2,h3 {
     background: #26241d
   }
 
+  .footerDiv{
+    position: absolute;
+    bottom: 0;
+    text-align: center;
+    align-items: center;
+  }
+
+  .topBarDiv {
+    position: absolute;
+    padding: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin: 1px;
+    border: 1px solid white;
+    text-align: left;
+  }
+  .topBarSpan{
+    border: none;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    text-align: left;
+    vertical-align: middle;
+  }
+
   a:link {
     color: #58a6ff
   }
