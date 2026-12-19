@@ -10,13 +10,19 @@ Disallow: /
 User-agent: ClaudeBot #An IQ too low?
 Disallow: /
 
-User-agent: anthropic-ai #Sad that your stock crashed?
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: Claude-SearchBot #Sad that your stock crashed?
+Disallow: /
+
+User-agent: Claude-User #usually entitled
 Disallow: /
 
 User-agent: Google-Extended #keepandroidopen.org
 Disallow: /
 
-User-agent: MistralBot #The chonk is forbidden
+User-agent: MistralAI-User #The chonk is forbidden
 Disallow: /
 
 User-agent: CCBot #Who is he?
