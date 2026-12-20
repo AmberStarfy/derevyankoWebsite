@@ -26,11 +26,13 @@ h1,h2,h3 {
 
   .topBarDiv {
     position: absolute;
+    background: #26241d; /*preliminary support for sticky implemented*/
     padding: 0;
     top: 0;
     left: 0;
     right: 0;
     margin: 1px;
+    width: 100%;
     border: 1px solid white;
     text-align: left;
   }
