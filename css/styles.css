@@ -44,6 +44,15 @@ h1,h2,h3 {
     vertical-align: middle;
   }
 
+  .catPage {
+    display: inline-block;
+    text-align: center;
+  }
+  .catPage img {
+    zoom: 0.25;
+    max-width: 100%;
+  }
+
   a:link {
     color: #58a6ff
   }
