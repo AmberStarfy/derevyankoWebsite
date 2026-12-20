@@ -17,10 +17,11 @@ h1,h2,h3 {
   }
 
   .footerDiv{
-    position: absolute;
+    position: relative;
     bottom: 0;
     text-align: center;
     align-items: center;
+    font-size: smaller;
   }
 
   .topBarDiv {
@@ -41,6 +42,15 @@ h1,h2,h3 {
     bottom: 0;
     text-align: left;
     vertical-align: middle;
+  }
+
+  .catPage {
+    display: inline-block;
+    text-align: center;
+  }
+  .catPage img {
+    zoom: 0.25;
+    max-width: 100%;
   }
 
   a:link {
