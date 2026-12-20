@@ -14,10 +14,10 @@ User-agent: OAI-SearchBot
 Disallow: /
 
 User-agent: Claude-SearchBot #Sad that your stock crashed?
-Disallow: /
+Allow: /
 
 User-agent: Claude-User #usually entitled
-Disallow: /
+Allow: /
 
 User-agent: Google-Extended #keepandroidopen.org
 Disallow: /
